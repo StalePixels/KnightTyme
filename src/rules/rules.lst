@@ -1,0 +1,4 @@
+command.c
+move.c
+people.c
+ship.c
