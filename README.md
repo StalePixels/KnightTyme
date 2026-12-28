@@ -6,6 +6,16 @@ A mod for the ZX Spectrum Next of the 1986 Spectrum 128K game Knight Tyme, by Da
 
 Magic Knight is on the starship USS Pisces in the 25th century, and nobody there believes that he exists. He needs an identity card, a crew that does what he says, and a way back to his own time. He has 30 days.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Knight Tyme Enhancer](https://spun.nextbestnetwork.com/catalogue/kwy66m). On a Next with SPUN:
+
+```
+.spun get kwy66m
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/kwy66m/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/knight_tyme](https://www.stalepixels.com/dev/spooge/knight_tyme/).
+
 ## Start it
 
 You need a ZX Spectrum Next. 1 MB is enough.
